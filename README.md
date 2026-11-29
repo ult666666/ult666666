@@ -36,7 +36,7 @@ I study HCI and business at Carnegie Mellon. I build software for finance and da
 - [Snowfall OS](https://github.com/ult666666/snowfall-os): a snowy village for the Mac desktop where each cottage opens a folder. [Visit it](https://ult666666.github.io/snowfall-os/)
 - [MOTIONX](https://github.com/ult666666/motionx-studio): the site for my studio. Next.js
 
-I also write agent skills: 20 small, offline `SKILL.md` workflows for coding agents, sold on [Agensi](https://agensi.io).
+I also write agent skills: small, offline Python checks for coding agents, listed on [Agensi](https://www.agensi.io/creators/cdandrs). Three of them are free: [AI Diff Risk Review](https://www.agensi.io/skills/ai-diff-risk-review-check-ai-written-code-before-merge), [PR Description Writer](https://www.agensi.io/skills/pr-description-writer-commit-message-with-risk-notes) and [Ship Check](https://www.agensi.io/skills/ship-check-find-release-blockers-in-a-local-repo).
 
 Mostly Python, TypeScript and SQL, plus Rust. Day to day: FastAPI, PostgreSQL, dbt, DuckDB, React, Next.js, pytest, Playwright and GitHub Actions.
 
